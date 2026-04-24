@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Product Showcase | Full Page Slider</title>
+
+    <!-- Google Fonts: Outfit untuk look yang modern & sleek -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="overflow-hidden font-['Outfit'] transition-colors duration-1000 ease-in-out bg-[#1A1A1A]" id="app-body">
+
+    <!-- Swiper Full Page Container -->
+    <div class="swiper mySwiper h-screen w-full">
+        <div class="swiper-wrapper">
+
+            <!-- SLIDE 1: NESCAFE XPRESS BLACK ROAST -->
+            <div class="swiper-slide flex items-center justify-center relative overflow-hidden" data-bg="#1A1A1A">
+                
+                <!-- LAYER BACKGROUND GAMBAR -->
+                <div class="absolute inset-0 z-0">
+                    <!-- Unsplash photo of dark roasted coffee beans -->
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1920&auto=format&fit=crop" class="w-full h-full object-cover slide-bg origin-center" alt="Coffee Background">
+                    <!-- Gradient overlay supaya teks tetap terbaca elegan -->
+                    <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#1A1A1A] via-[#1A1A1A]/80 to-[#1A1A1A]/10"></div>
+                </div>
+
+                <div
+                    class="container mx-auto px-6 lg:px-20 flex flex-col lg:flex-row items-center justify-center lg:justify-between h-full pt-12 lg:pt-0 relative z-10">
+
+                    <!-- Text Content -->
+                    <div
+                        class="w-full lg:w-1/2 z-10 text-white flex flex-col justify-center items-center lg:items-start text-center lg:text-left order-2 lg:order-1 mt-6 lg:mt-0">
+                        <span
+                            class="slide-subtitle text-neutral-400 uppercase tracking-[0.3em] font-semibold text-sm mb-3">Black
+                            Roast</span>
+                        <h1
+                            class="text-6xl md:text-8xl lg:text-9xl font-black mb-6 uppercase tracking-tighter leading-[0.9] slide-title drop-shadow-lg">
+                            Nescafé<br>Xpress
+                        </h1>
+                        <p class="text-lg md:text-xl font-light mb-10 max-w-lg slide-desc text-white/90 drop-shadow-md">
+                            Kopi hitam panggang ekstra tebal untuk semangat maksimal. Fokus tanpa batas sepanjang hari untuk setiap aktivitasmu.
+                        </p>
+                        <button
+                            class="slide-btn group relative px-10 py-5 bg-white text-[#1A1A1A] font-bold rounded-full overflow-hidden shadow-2xl shadow-black/80 uppercase tracking-widest text-sm transform transition-transform hover:scale-105 active:scale-95">
+                            <span class="relative z-10">Beli Sekarang</span>
+                            <div
+                                class="absolute inset-0 bg-neutral-300 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300">
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Product Image -->
+                    <div
+                        class="w-full lg:w-1/2 h-[45%] lg:h-full flex items-center justify-center relative order-1 lg:order-2">
+                        <!-- Decorative Glow Blob -->
+                        <div
+                            class="absolute w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-white/5 rounded-full blur-[100px] blob mix-blend-overlay">
+                        </div>
+                        <img src="pngegg.png"
+                            alt="Nescafé Xpress Black Roast"
+                            class="product-img object-contain z-20 w-[180px] md:w-[280px] lg:w-[350px] drop-shadow-[0_35px_35px_rgba(0,0,0,0.8)]">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- SLIDE 2: RED BULL ENERGY DRINK -->
+            <div class="swiper-slide flex items-center justify-center relative overflow-hidden" data-bg="#112F73">
+                
+                <!-- LAYER BACKGROUND GAMBAR -->
+                <div class="absolute inset-0 z-0">
+                    <!-- Unsplash photo energy / dynamic water blast -->
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1920&auto=format&fit=crop" class="w-full h-full object-cover slide-bg origin-center mix-blend-screen opacity-60" alt="Energy Splash Background">
+                    <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#112F73]/90 via-[#112F73]/70 to-transparent"></div>
+                </div>
+
+                <div
+                    class="container mx-auto px-6 lg:px-20 flex flex-col lg:flex-row items-center justify-center lg:justify-between h-full pt-12 lg:pt-0 relative z-10">
+
+                    <div
+                        class="w-full lg:w-1/2 z-10 text-white flex flex-col justify-center items-center lg:items-start text-center lg:text-left order-2 lg:order-1 mt-6 lg:mt-0">
+                        <span
+                            class="slide-subtitle text-blue-200 uppercase tracking-[0.3em] font-semibold text-sm mb-3">Minuman
+                            Energi</span>
+                        <h1
+                            class="text-6xl md:text-8xl lg:text-9xl font-black mb-6 uppercase tracking-tighter leading-[0.9] slide-title drop-shadow-lg">
+                            Red Bull<br>Original
+                        </h1>
+                        <p class="text-lg md:text-xl font-light mb-10 max-w-lg slide-desc text-white/90 drop-shadow-md">
+                            Vitalizes body and mind®. Membawa energi instan untuk menemani hari yang padat dan memberikan sayap di setiap tantangan.
+                        </p>
+                        <button
+                            class="slide-btn group relative px-10 py-5 bg-white text-[#112F73] font-bold rounded-full overflow-hidden shadow-2xl shadow-blue-900/40 uppercase tracking-widest text-sm transform transition-transform hover:scale-105 active:scale-95">
+                            <span class="relative z-10">Beli Sekarang</span>
+                            <div
+                                class="absolute inset-0 bg-blue-100 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300">
+                            </div>
+                        </button>
+                    </div>
+
+                    <div
+                        class="w-full lg:w-1/2 h-[45%] lg:h-full flex items-center justify-center relative order-1 lg:order-2">
+                        <div
+                            class="absolute w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-red-400/20 rounded-full blur-[100px] blob mix-blend-screen">
+                        </div>
+                        <img src="pngegg(1).png"
+                            alt="Red Bull Energy Drink"
+                            class="product-img object-contain z-20 w-[180px] md:w-[280px] lg:w-[350px] drop-shadow-[0_35px_35px_rgba(0,0,0,0.6)]">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- SLIDE 3: FANTA ORANGE -->
+            <div class="swiper-slide flex items-center justify-center relative overflow-hidden" data-bg="#FF6A00">
+                
+                <!-- LAYER BACKGROUND GAMBAR -->
+                <div class="absolute inset-0 z-0">
+                    <!-- Unsplash photo orange splash/textures -->
+                    <img src="https://images.unsplash.com/photo-1555529733-0e670560f4e1?q=80&w=1920&auto=format&fit=crop" class="w-full h-full object-cover slide-bg origin-center opacity-80" alt="Orange Fruit Background">
+                    <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#FF6A00] via-[#FF6A00]/80 to-[#FF6A00]/20"></div>
+                </div>
+
+                <div
+                    class="container mx-auto px-6 lg:px-20 flex flex-col lg:flex-row items-center justify-center lg:justify-between h-full pt-12 lg:pt-0 relative z-10">
+
+                    <div
+                        class="w-full lg:w-1/2 z-10 text-white flex flex-col justify-center items-center lg:items-start text-center lg:text-left order-2 lg:order-1 mt-6 lg:mt-0">
+                        <span
+                            class="slide-subtitle text-yellow-200 uppercase tracking-[0.3em] font-semibold text-sm mb-3">Sabor
+                            Laranja</span>
+                        <h1
+                            class="text-6xl md:text-8xl lg:text-9xl font-black mb-6 uppercase tracking-tighter leading-[0.9] slide-title drop-shadow-lg">
+                            Fanta<br>Orange
+                        </h1>
+                        <p class="text-lg md:text-xl font-light mb-10 max-w-lg slide-desc text-white/90 drop-shadow-md">
+                            Rasa jeruk otentik yang meledak di lidah dengan kesegaran soda maksimal. Keceriaan dan semangat di dalam setiap kalengnya.
+                        </p>
+                        <button
+                            class="slide-btn group relative px-10 py-5 bg-white text-[#FF6A00] font-bold rounded-full overflow-hidden shadow-2xl shadow-orange-900/40 uppercase tracking-widest text-sm transform transition-transform hover:scale-105 active:scale-95">
+                            <span class="relative z-10">Beli Sekarang</span>
+                            <div
+                                class="absolute inset-0 bg-yellow-100 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300">
+                            </div>
+                        </button>
+                    </div>
+
+                    <div
+                        class="w-full lg:w-1/2 h-[45%] lg:h-full flex items-center justify-center relative order-1 lg:order-2">
+                        <div
+                            class="absolute w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-white/20 rounded-full blur-[100px] blob mix-blend-overlay">
+                        </div>
+                        <img src="pngegg(2).png"
+                            alt="Fanta Orange Sabor Laranja"
+                            class="product-img object-contain z-20 w-[180px] md:w-[280px] lg:w-[350px] drop-shadow-[0_35px_35px_rgba(150,50,0,0.5)]">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Swiper Pagination (Dots) -->
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- Core Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>

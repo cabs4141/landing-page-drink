@@ -1,0 +1,55 @@
+/*
+  Style.css
+  Fokus CSS ini sebagian besar untuk me-reset dan menghandle interaksi dasar serta Swiper styling.
+  Mayoritas styling komponen menggunakan Tailwind CSS.
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Menyembunyikan elemen sebelum JS/GSAP berjalan untuk mencegah FOUC (Flash of Unstyled Content) */
+.slide-subtitle,
+.slide-title, 
+.slide-desc, 
+.slide-btn, 
+.product-img, 
+.blob {
+    visibility: hidden;
+    opacity: 0;
+}
+
+/* Mencegah gambar terseret/ter-highlight yang mengganggu user experience peng-swipe-an navigasi */
+img {
+    pointer-events: none;
+    user-select: none;
+}
+
+/* Custom Swiper Pagination Dots Styling */
+.swiper-pagination {
+    /* Offset posisi dot pagination dari sisi kanan */
+    right: 30px !important;
+}
+
+.swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.4);
+    opacity: 1;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    margin: 8px 0 !important;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: white;
+    height: 32px;
+    border-radius: 99px;
+    box-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
